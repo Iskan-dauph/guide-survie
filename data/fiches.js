@@ -157,9 +157,9 @@ const FICHES = [
   },
 
 {
-    titre: "J'aime vivre",
+    titre: "Le café de la buvette",
     categorie: "Vie pratique",
-    texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
+    texte: "Dans la buvette de la fac, il y a quelqu'un qui prépare le café directement au comptoir.",
     auteur: "Elyes"
   },
   {
