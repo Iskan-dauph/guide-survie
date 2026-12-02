@@ -165,7 +165,7 @@ const FICHES = [
   {
     titre: "Un petit pas chaque jour",
     categorie: "Conseils",
-    texte: "Meme une partie avancée peut faire une grande difference avec le temps",
+    texte: "Même une petite avancée peut faire une grande différence avec le temps.",
     auteur: "Firas"
   },
 {
