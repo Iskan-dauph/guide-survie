@@ -38,7 +38,9 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 - Lilia Sfaxi — enseignante
 
 <!-- ===== AJOUTEZ VOTRE NOM CI-DESSOUS ===== -->
-- Iskander Chaieb - étudiant Firas Taga - étudiant
+- Iskander Chaieb - étudiant 
+- Firas Taga - étudiant
+- Mariem Ben Arab - étudiant
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
 
