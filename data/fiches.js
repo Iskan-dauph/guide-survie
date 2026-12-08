@@ -138,7 +138,7 @@ const FICHES = [
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
 {
-    titre: "Apprendre autrement",
+    titre: "Une bonne organisation pour réussir",
     categorie: "Astuces",
     texte: "Organisez votre temps et avancez étape par étape pour mieux réussir.",
     auteur: "Mariem"
