@@ -30,6 +30,15 @@ Après chaque modification, enregistrez le fichier et rafraîchissez la page du 
 
 \---
 
+## Le projet
+
+Ce guide rassemble des fiches de conseils pour les nouveaux étudiants de Dauphine Tunis.
+Chaque fiche est écrite dans `data/fiches.js` et s'affiche automatiquement sur la page d'accueil.
+On navigue entre les fiches grâce au menu en haut du site.
+
+\---
+
+
 ## Contributeurs
 
 Ajoutez votre ligne à la fin de cette liste, en respectant le format.
@@ -45,6 +54,12 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 ```
 
 \---
+## Remerciements
+
+Merci au groupe 8 qui nous a envoyé ses fiches.
+
+\---
+
 
 ## En cas de problème
 
