@@ -1,7 +1,8 @@
 # Guide de Survie — Dauphine Tunis
 
-Un petit site qui rassemble les conseils pratiques qu'on aurait aimé
-recevoir en arrivant sur le campus.
+Un petit site qui rassemble les conseils pratiques qu'on aurait aimé recevoir en arrivant sur le campus.
+
+**Le guide en ligne :** https://iskan-dauph.github.io/guide-survie/
 
 Ce dépôt est le support du module **Git \& GitHub**. Vous n'avez pas à
 savoir développer pour y contribuer : chaque modification à faire vous
