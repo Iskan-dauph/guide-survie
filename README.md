@@ -14,7 +14,6 @@ est donnée mot pour mot dans l'énoncé du TP.
 Double-cliquez sur `index.html`. Il s'ouvre dans votre navigateur. Il n'y a rien à installer, rien à compiler, aucun serveur à lancer.
 
 Après chaque modification, enregistrez le fichier et rafraîchissez la page du navigateur (`F5`, ou `Cmd + R` sur Mac).
-
 \---
 
 ## Ce que contient le dépôt
@@ -32,16 +31,12 @@ Après chaque modification, enregistrez le fichier et rafraîchissez la page du 
 
 ## Contributeurs
 
-Ajoutez votre ligne à la fin de cette liste, en respectant le format.
-
 ```html
 - Lilia Sfaxi — enseignante
 
-<!-- ===== AJOUTEZ VOTRE NOM CI-DESSOUS ===== -->
 - Iskander Chaieb - étudiant 
 - Firas Taga - étudiant
 - Mariem Ben Arab - étudiant
-<!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
 
 \---
